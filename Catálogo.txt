@@ -1,0 +1,2 @@
+# Uma linha por jogo: Nome|link direto do .pkg
+Meu Jogo|https://github.com/felipelujan2013-lab/peek-loja/releases/download/v1/meujogo.pkg
